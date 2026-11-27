@@ -43,7 +43,7 @@
         <section class="scene" data-title="2000년을 버틴 한 문장">
           <div class="story narr"><div class="who">🗼</div><div class="say"><span class="name">이야기</span>고대 그리스의 <span data-view="who:아리스토텔레스">아리스토텔레스</span>는 <b>무거운 물체가 가벼운 물체보다 빨리 떨어진다</b>고 했습니다. 돌과 깃털을 떨어뜨려 보면 누구나 그렇게 보였으니, 이 문장은 2000년 가까이 의심받지 않았습니다. 16세기 말, <span data-view="who:갈릴레오 갈릴레이">갈릴레이</span>가 여기에 토를 달았습니다. “공기가 없다면 둘은 똑같이 떨어질 것이다.”</div></div>
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">실험실장 유진</span>“어서 오세요, 신입 조사관님. 여기는 커다란 진공 통이 있는 낙하 실험실입니다. 갈릴레이는 진공 통을 만들 수 없었지만 우리는 있죠. 시작하기 전에, 조사관님의 예상부터 들어 봅시다.”</div></div>
-          <figure class="hero-art"><img src="img/vacuum-drop.webp" alt="실험실 바닥판 위에 공기를 빼는 펌프와 호스로 이어진 키 큰 유리 진공 통이 서 있다. 통 안에서 쇠공과 깃털이 같은 높이로 나란히 떨어지는 모습이 같은 시간 간격의 잔상으로 찍혀 있고, 아래로 갈수록 잔상 사이 간격이 벌어진다. 옆에는 피사의 사탑 모형이 놓여 있다." width="900" height="900" loading="lazy"><figcaption><b>공기를 빼면 깃털도 쇠공과 나란히 떨어집니다</b> 같은 시간 간격으로 찍은 잔상이 아래로 갈수록 벌어지는 것은 떨어지는 동안 계속 빨라진다는 뜻입니다. 그런데 쇠공과 깃털의 잔상은 언제나 같은 높이에 있습니다. 2000년 동안 믿어 온 ‘무거운 것이 먼저 떨어진다’는 공기 저항 때문에 생긴 착시였습니다. <span class="art-note">⚠ 통과 탑의 크기는 실제 비율이 아닙니다.</span></figcaption></figure>
+          <figure class="hero-art" data-kind-pos="tr"><img src="img/vacuum-drop.webp" alt="실험실 바닥판 위에 공기를 빼는 펌프와 호스로 이어진 키 큰 유리 진공 통이 서 있다. 통 안에서 쇠공과 깃털이 같은 높이로 나란히 떨어지는 모습이 같은 시간 간격의 잔상으로 찍혀 있고, 아래로 갈수록 잔상 사이 간격이 벌어진다. 옆에는 피사의 사탑 모형이 놓여 있다." width="900" height="900" loading="lazy"><figcaption><b>공기를 빼면 깃털도 쇠공과 나란히 떨어집니다</b> 같은 시간 간격으로 찍은 잔상이 아래로 갈수록 벌어지는 것은 떨어지는 동안 계속 빨라진다는 뜻입니다. 그런데 쇠공과 깃털의 잔상은 언제나 같은 높이에 있습니다. 2000년 동안 믿어 온 ‘무거운 것이 먼저 떨어진다’는 공기 저항 때문에 생긴 착시였습니다. <span class="art-note">⚠ 통과 탑의 크기는 실제 비율이 아닙니다.</span></figcaption></figure>
           <div class="case-file"><b class="k">준비물</b> 지름 5 cm 쇠공(약 0.5 kg) &nbsp;|&nbsp; 새의 깃털(약 1 g) &nbsp;|&nbsp; 높이 <b>5.0 m</b> 짜리 투명 통 &nbsp;|&nbsp; 통 안의 공기를 빼내는 펌프</div>
           <div class="gate loose" id="g1"></div>
         </section>
@@ -68,7 +68,7 @@
         <section class="scene" data-title="낙하 계산기 — 천체를 바꿔 보자">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">유진</span>“공기가 없을 때 낙하는 <b>오직 중력 가속도 g</b> 하나로 정해집니다. 떨어진 거리는 <b>h = ½gt²</b>, 그 순간의 속도는 <b>v = gt</b>. 천체마다 g가 다르니 같은 높이라도 걸리는 시간이 달라지죠. 계산기를 드릴 테니 직접 맞춰 보세요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-fall" width="900" height="380"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="calc"><canvas id="c-fall" width="900" height="380"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">떨어뜨리는 천체</div>
@@ -133,6 +133,15 @@
           </div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>진공 통 화면에서는</b> 공기 저항이 속도의 제곱에 비례한다고 보고, 종단 속도를 쇠공 약 93 m/s, 깃털 약 1.3 m/s로 정했습니다. <b>실제로는</b> 깃털이 뒤집히고 흔들리며 떨어져 움직임이 훨씬 복잡하고, 모양과 놓는 방향에 따라서도 결과가 달라집니다.</li>
+      <li><b>낙하 계산기에서는</b> 중력 가속도 g를 천체마다 값 하나로 고정합니다. <b>실제로는</b> 높이 올라갈수록 g가 조금씩 작아지고, 지구에서도 적도와 극지방의 g가 약 9.78~9.83 m/s²로 조금 다릅니다.</li>
+      <li><b>대포 화면에서는</b> 공기가 전혀 없고, 지구가 완전한 구이며 자전하지 않는다고 가정했습니다. <b>실제로는</b> 산꼭대기 높이에서는 공기 저항이 커서 이렇게 쏠 수 없고, 수백 km 위를 도는 인공위성도 아주 옅은 공기에 부딪혀 조금씩 고도가 낮아집니다.</li>
+      <li><b>삽화와 이야기에는</b> 피사의 사탑이 나옵니다. <b>실제로는</b> 갈릴레이가 탑에서 물체를 떨어뜨렸다는 이야기는 제자가 남긴 기록일 뿐 실제로 있었는지 확실하지 않고, 갈릴레이는 빗면에서 공을 굴리는 실험으로 낙하 법칙을 밝혔습니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 정한 값입니다. 천체별 중력 가속도(달 1.62, 화성 3.71, 지구 9.80, 목성 24.79 m/s²)는 널리 쓰이는 대표값입니다. 바탕 개념: 2022 개정 교육과정 통합과학1 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-01.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-01.html">개념정리 학습지</a>(<a href="sheet-01.html?key=1">정답</a>) · <a href="form-01.html">형성평가</a>(<a href="form-01.html?key=1">정답</a> · <a href="form-01.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -158,7 +167,7 @@
         <section class="scene" data-title="저울이 재는 것은 무엇인가">
           <div class="story"><div class="who">🧑‍🏫</div><div class="say"><span class="name">물리 선생님</span>“체중계는 사실 <b>질량을 재는 기계가 아니란다.</b> 체중계가 재는 것은 <b>발바닥을 떠받치는 힘(수직 항력 N)</b>이야. 엘리베이터가 가속도 a로 움직이면 서윤이에게 작용하는 알짜힘이 ma가 되어야 하니까, <b>N − mg = ma</b>, 곧 <b>N = m(g + a)</b>. 가속도를 직접 바꿔 보렴.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-elev" width="900" height="420"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="model calc"><canvas id="c-elev" width="900" height="420"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">엘리베이터의 가속도 a (위쪽이 +, m/s²)<span class="val" id="b-a-val">0.0</span></div>
@@ -196,7 +205,7 @@
               <div class="eyebrow">같은 설정으로 5초 동안</div>
               <h2 class="display" style="font-size:18px;">속도-시간 그래프 · 위치-시간 그래프</h2>
             </div>
-            <div class="canvas-wrap studio"><canvas id="c-gr" width="900" height="340"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="calc"><canvas id="c-gr" width="900" height="340"></canvas></div>
             <div class="toggle-row" style="margin:0 22px 18px;"><button class="btn primary" id="b-play" type="button">▶ 5초 동안 달려 보기</button></div>
             <div class="info-card" id="b-gr-info"></div>
           </div>
@@ -239,6 +248,15 @@
           </div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>엘리베이터 화면에서는</b> 사람을 하나의 점으로 보고, 공기 저항과 줄·도르래의 무게를 뺐습니다. 가속도도 슬라이더로 정한 값 하나입니다. <b>실제로는</b> 엘리베이터의 가속도가 서서히 커졌다 작아지고 몸도 흔들려, 체중계 눈금이 계속 조금씩 출렁입니다.</li>
+      <li><b>화물 로봇 화면에서는</b> 마찰력을 슬라이더로 정한 일정한 값으로 둡니다. <b>실제로는</b> 마찰력이 바닥과 바퀴의 재질, 짐의 무게에 따라 달라지고, 멈춰 있던 물체를 처음 움직일 때가 미끄러지는 동안보다 더 큰 힘이 듭니다.</li>
+      <li><b>그래프 화면에서는</b> 힘이 5초 내내 변하지 않아 속도-시간 그래프가 곧은 직선이 됩니다. <b>실제로는</b> 미는 힘이 순간마다 조금씩 달라지고 공기 저항도 있어, 측정한 그래프는 들쭉날쭉한 선이 됩니다.</li>
+      <li><b>얼음판 화면에서는</b> 마찰이 전혀 없고 0.5초 동안 200 N의 힘이 고르게 작용한다고 봅니다. <b>실제로는</b> 미는 힘이 처음에 커졌다 줄어들고, 얼음에도 약간의 마찰이 있어 밀려난 두 사람은 결국 멈춥니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 정한 값입니다. 바탕 개념: 2022 개정 교육과정 통합과학1 교과서. 실제 자료 칸의 볼트 구간 기록: 국제육상경기연맹(IAAF) 2009 베를린 세계선수권 생체역학 보고서(Graubner & Nixdorf, 2011), 우사인 볼트 9.58 초 결승의 10 m 구간 기록.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-02.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-02.html">개념정리 학습지</a>(<a href="sheet-02.html?key=1">정답</a>) · <a href="form-02.html">형성평가</a>(<a href="form-02.html?key=1">정답</a> · <a href="form-02.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -292,7 +310,7 @@
         <section class="scene" data-title="야구공 받기 — 충격량 = 힘 × 시간">
           <div class="story"><div class="who">👩‍🔧</div><div class="say"><span class="name">하늘</span>“이제 핵심입니다. 운동량을 바꾸려면 <b>힘</b>을 <b>시간</b>만큼 주어야 해요. 이 곱을 <b>충격량</b>이라 하고, <b>충격량 = 운동량의 변화</b>입니다(F·Δt = Δp). 시속 144 km로 날아오는 야구공을 맨손으로 받아 봅시다. 공을 멈추는 데 필요한 충격량은 <b>정해져 있습니다.</b> 우리가 바꿀 수 있는 것은 <b>시간</b>뿐이에요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-catch" width="900" height="340"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="model calc"><canvas id="c-catch" width="900" height="340"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">손을 뒤로 빼며 공을 멈추는 시간 (초)<span class="val" id="c-t-val">0.010 초</span></div>
@@ -307,9 +325,9 @@
 
         <section class="scene" data-title="최종 시험 — 자동차 앞부분을 설계하라">
           <div class="story"><div class="who">👩‍🔧</div><div class="say"><span class="name">하늘</span>“마지막 과제입니다. 시속 50 km(14 m/s)로 달리던 1,400 kg 자동차를 벽에 부딪히게 합니다. 앞부분이 <b>찌그러지는 거리</b>를 설계하세요. 너무 단단하면 순식간에 멈춰 탑승자가 못 견디고, 너무 무르면 찌그러짐이 <b>승객실까지</b> 밀고 들어옵니다. 앞부분에 쓸 수 있는 길이는 <b>1.20 m</b>까지예요.”</div></div>
-          <figure class="hero-art"><img src="img/crash-test.webp" alt="콘크리트 충돌 벽에 부딪힌 승용차를 시험장 바닥째 잘라 낸 모형. 차 앞부분은 주황색 뼈대와 함께 아코디언처럼 접혀 있고, 문을 떼어 낸 승객실은 뼈대가 반듯하게 남아 있으며, 안전띠를 맨 시험용 인형이 부풀어 오른 에어백에 기대어 있다." width="900" height="900" loading="lazy"><figcaption><b>충돌 시험장의 자동차는 앞부분부터 일부러 접힙니다</b> 자동차 충돌 시험에서는 실제 차를 콘크리트 벽에 부딪쳐 봅니다. 시험이 끝난 차를 보면 앞부분은 아코디언처럼 접혀 있지만, 사람이 앉는 승객실은 단단한 뼈대가 모양을 지킵니다. 앞부분이 얼마나 접혀야 탑승자가 안전한지는 아래 모형에서 직접 정하게 됩니다.</figcaption></figure>
+          <figure class="hero-art" data-kind-pos="tr"><img src="img/crash-test.webp" alt="콘크리트 충돌 벽에 부딪힌 승용차를 시험장 바닥째 잘라 낸 모형. 차 앞부분은 주황색 뼈대와 함께 아코디언처럼 접혀 있고, 문을 떼어 낸 승객실은 뼈대가 반듯하게 남아 있으며, 안전띠를 맨 시험용 인형이 부풀어 오른 에어백에 기대어 있다." width="900" height="900" loading="lazy"><figcaption><b>충돌 시험장의 자동차는 앞부분부터 일부러 접힙니다</b> 자동차 충돌 시험에서는 실제 차를 콘크리트 벽에 부딪쳐 봅니다. 시험이 끝난 차를 보면 앞부분은 아코디언처럼 접혀 있지만, 사람이 앉는 승객실은 단단한 뼈대가 모양을 지킵니다. 앞부분이 얼마나 접혀야 탑승자가 안전한지는 아래 모형에서 직접 정하게 됩니다.</figcaption></figure>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-crush" width="900" height="600"></canvas></div>
+            <div class="canvas-wrap studio" data-kind-pos="br"><canvas id="c-crush" width="900" height="600"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">앞부분이 찌그러지는 거리 d (m)<span class="val" id="c-d-val">0.20 m</span></div>
@@ -340,6 +358,15 @@
           </div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>수레 화면에서는</b> 한 줄 위의 정면 충돌만 다루고, 충돌을 ‘완전 탄성’과 ‘완전 비탄성’ 두 가지로만 나눕니다. <b>실제로는</b> 대부분의 충돌이 그 사이에 있어 운동 에너지의 일부가 소리·열·찌그러짐으로 바뀌고, 비스듬히 부딪히는 경우도 많습니다.</li>
+      <li><b>야구공 화면에서는</b> 공을 멈추는 동안의 힘을 평균 힘 하나로 나타냅니다. <b>실제로는</b> 공이 손에 닿는 순간 힘이 크게 치솟았다가 줄어들고, 공과 손이 찌그러지는 정도에 따라서도 달라집니다.</li>
+      <li><b>자동차 설계 화면에서는</b> 차가 일정한 비율로 느려진다고 봅니다(등가속도). <b>실제로는</b> 충돌하는 동안 힘이 순간마다 크게 출렁이고, 탑승자는 안전띠와 에어백에 붙잡히기까지 차보다 조금 늦게 느려지기 시작합니다.</li>
+      <li><b>합격 기준 ‘20 g 이하’는</b> 이 화면에서 정한 기준입니다. <b>실제로</b> 사람이 견디는 정도는 감속도의 크기뿐 아니라 그 상태가 얼마나 오래 이어지는지, 힘이 몸의 어디에 걸리는지에 따라 달라집니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림과 사고 기록의 수치는 수업용으로 정한 값입니다. 바탕 개념: 2022 개정 교육과정 통합과학1 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-03.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-03.html">개념정리 학습지</a>(<a href="sheet-03.html?key=1">정답</a>) · <a href="form-03.html">형성평가</a>(<a href="form-03.html?key=1">정답</a> · <a href="form-03.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -396,31 +423,31 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=c3418585"></script>
+<script src="../assets/theme.js?v=b0f7ed73"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>
 <script src="../assets/quiz.js?v=d1e13494"></script>
-<script src="../assets/lab.js?v=5ab4e410"></script>
+<script src="../assets/lab.js?v=8e2a04e0"></script>
 <script src="../assets/share-config.js?v=645d418e"></script>
 <script src="../assets/share.js?v=8ebc37fa"></script>
 <script src="../assets/account.js?v=435378ac"></script>
-<script src="episodes.js"></script>
-<script src="worked.js"></script>
-<script src="handoff.js"></script>
-<script src="quiz-items.js"></script>
+<script src="episodes.js?v=00de05a2"></script>
+<script src="worked.js?v=45950a0f"></script>
+<script src="handoff.js?v=7484c7fd"></script>
+<script src="quiz-items.js?v=e809d8a2"></script>
 <script src="../assets/review.js?v=c07fe051"></script>
 <script src="../assets/peer.js?v=b6f0b008"></script>
 <script src="../assets/qboard.js?v=b3bb8d32"></script>
-<script src="lab-cases.js"></script>
+<script src="lab-cases.js?v=5e50b113"></script>
 <script src="../assets/inquiry.js?v=405fc23c"></script>
-<script src="inquiry-items.js"></script>
+<script src="inquiry-items.js?v=c1023a08"></script>
 <script src="../assets/link.js?v=48d3d217"></script>
-<script src="real-cases.js"></script>
+<script src="real-cases.js?v=1f095c35"></script>
 <script src="../assets/precheck.js?v=6e00687c"></script>
-<script src="precheck-items.js"></script>
-<script src="try-items.js"></script>
-<script src="scale-items.js"></script>
+<script src="precheck-items.js?v=5271198f"></script>
+<script src="try-items.js?v=429f8eb7"></script>
+<script src="scale-items.js?v=25784fdd"></script>
 <script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
 </body>
 </html>

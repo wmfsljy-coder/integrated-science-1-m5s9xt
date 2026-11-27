@@ -52,8 +52,8 @@
         <section class="scene" data-title="판독실 — 주기율표를 훑다">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">서윤</span>“먼저 표 자체를 읽어야 합니다. 원자 번호를 1부터 20까지 밀어 보세요. 가운데에는 그 원자의 <b>전자 껍질</b>이, 아래에는 원자 반지름과 이온화 에너지가 그려집니다. 어디서 무엇이 <b>되풀이</b>되는지 눈으로 찾아보세요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="a-tab" width="900" height="280"></canvas></div>
-            <div class="canvas-wrap studio"><canvas id="a-trend" width="900" height="340"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="sketch"><canvas id="a-tab" width="900" height="280"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="text"><canvas id="a-trend" width="900" height="340"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">원자 번호<span class="val" id="a-z-val">1 · 수소</span></div>
@@ -68,7 +68,7 @@
         <section class="scene" data-title="빈칸 예측실 — 에카규소">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">서윤</span>“이제 1871년의 멘델레예프가 되어 보세요. 빈칸의 <b>위·아래·왼쪽·오른쪽</b> 네 이웃의 값이 화면에 나와 있습니다. 성질이 표를 따라 <b>고르게</b> 변한다면, 빈칸의 값은 어디쯤에 있어야 할까요? 두 슬라이더를 움직여 예측값을 적어 내세요. ‘높다 · 낮다’로만 알려 드리겠습니다.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="a-eka" width="900" height="420"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="text calc"><canvas id="a-eka" width="900" height="420"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">예측 · 원자량<span class="val" id="a-am-val">60.0</span></div>
@@ -124,6 +124,15 @@
           <div class="stage-card" style="padding:6px 0 4px"><div id="wk1"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 전자를 원자핵 둘레의 동그란 껍질 위에 놓인 점으로 그립니다. <b>실제로는</b> 전자가 정해진 원을 도는 구슬이 아니라 원자핵 둘레에 확률로 퍼져 있고, 껍질 그림만으로는 원자 번호 19번 이후 전자가 채워지는 순서를 모두 설명하기 어렵습니다.</li>
+      <li><b>모형에서는</b> 원자 반지름을 원소마다 하나의 값으로 보여 줍니다. <b>실제로는</b> 원자의 가장자리가 뚜렷하지 않아서, 재는 방법(공유 결합 반지름, 금속 결합 반지름 등)에 따라 값이 꽤 달라지고, 18족 원소는 다른 원소와 같은 방법으로 재기 어렵습니다.</li>
+      <li><b>모형에서는</b> 빈칸의 값을 위·아래·왼쪽·오른쪽 네 이웃의 평균으로 예측합니다. <b>실제로는</b> 성질이 표를 따라 늘 고르게 변하지는 않아서, 평균만으로는 잘 맞지 않는 성질과 원소도 많습니다.</li>
+      <li><b>모형에서는</b> 반응의 격렬함을 1족은 이온화 에너지, 17족은 전기음성도 하나만 보고 0~100의 눈금으로 바꿉니다. <b>실제로는</b> 녹는점, 생긴 물질이 물에 녹는 정도, 반응열 같은 여러 요인이 함께 작용합니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 멘델레예프의 예측값(1871년)과 빈클러가 잰 저마늄의 값(1886년)은 이야기 속 기록을 따랐습니다. 이 소단원의 실제 자료 카드: 미국 국립보건원 PubChem 주기율표(이온화 에너지는 NIST 원자 스펙트럼 자료), 사본은 이 단원의 data/elements.js.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-01.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-01.html">개념정리 학습지</a>(<a href="sheet-01.html?key=1">정답</a>) · <a href="form-01.html">형성평가</a>(<a href="form-01.html?key=1">정답</a> · <a href="form-01.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -195,7 +204,7 @@
                 </div>
               </div>
             </div>
-            <div class="canvas-wrap studio"><canvas id="b-prop" width="900" height="576"></canvas></div>
+            <div class="canvas-wrap studio" data-kind-pos="br"><canvas id="b-prop" width="900" height="576"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">온도<span class="val" id="b-t-val">20 ℃</span></div>
@@ -228,6 +237,15 @@
           <div class="stage-card" style="padding:6px 0 4px"><div id="wk2"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 전자를 원자 둘레의 정해진 자리에 놓인 점으로 그리고, 바깥 껍질을 8개(수소는 2개) 채우면 안정해진다고 판정합니다. <b>실제로는</b> 전자가 확률로 퍼져 있고, BF₃나 PCl₅처럼 옥텟 규칙에서 벗어나는 물질도 많습니다.</li>
+      <li><b>모형에서는</b> 결합을 이온 결합과 공유 결합 두 가지로 딱 나눕니다. <b>실제로는</b> 두 원자의 전기음성도 차이에 따라 그 사이가 이어져 있어서, 칼로 자르듯 나뉘지 않습니다.</li>
+      <li><b>모형에서는</b> 전구가 켜지는지 꺼지는지 둘 중 하나로 전기가 통하는지를 보여 줍니다. <b>실제로는</b> 전기가 통하는 정도는 연속적인 값이라, 순수한 물에도 아주 약한 전류가 흐르고, 수돗물이 잘 통하는 것은 녹아 있는 이온 때문입니다.</li>
+      <li><b>모형에서는</b> 설탕의 녹는점을 약 186 ℃ 하나로 둡니다. <b>실제로는</b> 설탕은 녹으면서 분해되기 시작해서, 가열하는 빠르기 같은 조건에 따라 녹는점이 조금씩 다르게 나옵니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 단순하게 정한 값이고, 녹는점은 교과서·참고서에 실린 대표값이며, 염화 나트륨의 녹는점은 자료에 따라 조금씩 다른 값으로 실리기도 합니다. 바탕: 2022 개정 교육과정 통합과학1 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-02.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-02.html">개념정리 학습지</a>(<a href="sheet-02.html?key=1">정답</a>) · <a href="form-02.html">형성평가</a>(<a href="form-02.html?key=1">정답</a> · <a href="form-02.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -278,7 +296,7 @@
                 </div>
               </div>
             </div>
-            <div class="canvas-wrap studio"><canvas id="c-carb" width="900" height="360"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="text"><canvas id="c-carb" width="900" height="360"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">탄소 개수<span class="val" id="c-n-val">1개</span></div>
@@ -302,7 +320,7 @@
                 </div>
               </div>
             </div>
-            <div class="canvas-wrap studio"><canvas id="c-poly" width="900" height="380"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="calc"><canvas id="c-poly" width="900" height="380"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">이어 붙인 단위체 수<span class="val" id="c-len-val">2개</span></div>
@@ -328,6 +346,15 @@
           <div class="stage-card" style="padding:6px 0 4px"><div id="wk3"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 사면체가 나눠 쓰는 산소 수를 0~4의 정수로만 다룹니다. <b>실제로는</b> 각섬석처럼 사슬 두 줄이 붙어 나눠 쓰는 산소 수가 2와 3이 섞인 구조도 있고, 규소 자리에 알루미늄이 들어가거나 철·마그네슘·칼슘 같은 양이온이 사이에 끼어 전하를 맞춥니다.</li>
+      <li><b>모형에서는</b> 탄소 사슬을 한 평면 위의 고른 지그재그로 그렸습니다. <b>실제로는</b> 탄소와 탄소 사이의 단일 결합을 축으로 돌 수 있어서, 사슬이 여러 모양으로 구부러지며 계속 모양을 바꿉니다.</li>
+      <li><b>모형에서는</b> 탄소가 한 줄로 이어진 사슬과 고리만 다룹니다. <b>실제로는</b> 같은 분자식이라도 가지가 달린 이성질체가 있고, 가지가 달리면 끓는점이 더 낮아집니다.</li>
+      <li><b>모형에서는</b> 단위체를 늘어놓는 모든 순서가 똑같이 가능하다고 보고 20ⁿ, 4ⁿ으로 가짓수를 셉니다. <b>실제로는</b> 만들어져도 제대로 접히거나 기능하지 못하는 서열이 훨씬 많고, 단백질은 서열이 정하는 입체 모양에 따라 하는 일이 달라집니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 끓는점은 n-알케인과 사이클로알케인의 1기압 측정값(교과서·참고서 수록값)이고, 지각의 질량비(산소 46.6%, 규소 27.7%)도 교과서 수록값입니다. 그 밖의 그림 수치는 수업용으로 정한 값입니다. 바탕: 2022 개정 교육과정 통합과학1 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-03.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-03.html">개념정리 학습지</a>(<a href="sheet-03.html?key=1">정답</a>) · <a href="form-03.html">형성평가</a>(<a href="form-03.html?key=1">정답</a> · <a href="form-03.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -428,6 +455,15 @@
           <div class="stage-card" style="padding:6px 0 4px"><div id="wk4"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 띠를 건너뛴 전자의 비율을 ‘exp(−Eg ÷ 2kT)’ 한 식으로만 셉니다. <b>실제로는</b> 온도에 따라 달라지는 다른 항도 함께 들어가고, 띠 간격 자체도 온도가 오르면 조금 줄어듭니다.</li>
+      <li><b>모형에서는</b> 띠 간격 0.3 eV와 3.0 eV를 기준으로 도체·반도체·절연체를 나눕니다. <b>실제로는</b> 이 경계가 교과서용 어림선이어서, 질화 갈륨(약 3.4 eV)처럼 띠 간격이 3 eV를 넘는데도 반도체로 쓰는 물질이 있습니다.</li>
+      <li><b>모형에서는</b> 섞어 넣은 불순물 원자 하나가 나르개(전자나 양공)를 하나씩 내놓는다고 둡니다. <b>실제로는</b> 상온에서는 대체로 그렇지만, 온도가 아주 낮으면 나르개가 줄어들고, 불순물을 너무 많이 넣으면 성질이 달라집니다.</li>
+      <li><b>모형에서는</b> 다이오드 전류를 이상적인 식 하나로 그렸습니다. <b>실제로는</b> 다이오드 안의 저항 때문에 순방향 전류가 식보다 덜 늘고, 역방향 전압이 아주 커지면 갑자기 큰 전류가 흐르는 항복이 일어납니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 비저항(구리 1.7×10⁻⁸ Ω·m, 순수한 규소 약 2.3×10³ Ω·m)과 띠 간격(규소 1.12 eV, 저마늄 0.67 eV)은 교과서·참고서에 실린 대표값이고, 그 밖의 그림 수치는 수업용으로 정한 값입니다. 바탕: 2022 개정 교육과정 통합과학1 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-04.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-04.html">개념정리 학습지</a>(<a href="sheet-04.html?key=1">정답</a>) · <a href="form-04.html">형성평가</a>(<a href="form-04.html?key=1">정답</a> · <a href="form-04.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -484,32 +520,32 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=c3418585"></script>
+<script src="../assets/theme.js?v=b0f7ed73"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>
 <script src="../assets/quiz.js?v=d1e13494"></script>
-<script src="../assets/lab.js?v=5ab4e410"></script>
+<script src="../assets/lab.js?v=8e2a04e0"></script>
 <script src="../assets/share-config.js?v=645d418e"></script>
 <script src="../assets/share.js?v=8ebc37fa"></script>
 <script src="../assets/account.js?v=435378ac"></script>
-<script src="episodes.js"></script>
-<script src="worked.js"></script>
-<script src="handoff.js"></script>
-<script src="quiz-items.js"></script>
+<script src="episodes.js?v=67fd3926"></script>
+<script src="worked.js?v=ccd5379a"></script>
+<script src="handoff.js?v=58bf0b9e"></script>
+<script src="quiz-items.js?v=a45a2ff6"></script>
 <script src="../assets/review.js?v=c07fe051"></script>
 <script src="../assets/peer.js?v=b6f0b008"></script>
 <script src="../assets/qboard.js?v=b3bb8d32"></script>
-<script src="lab-cases.js"></script>
+<script src="lab-cases.js?v=d636683e"></script>
 <script src="../assets/inquiry.js?v=405fc23c"></script>
-<script src="inquiry-items.js"></script>
+<script src="inquiry-items.js?v=d161d939"></script>
 <script src="../assets/link.js?v=48d3d217"></script>
-<script src="data/elements.js"></script>
-<script src="real-cases.js"></script>
+<script src="data/elements.js?v=5775ae4c"></script>
+<script src="real-cases.js?v=af3a3b2d"></script>
 <script src="../assets/precheck.js?v=6e00687c"></script>
-<script src="precheck-items.js"></script>
-<script src="try-items.js"></script>
-<script src="scale-items.js"></script>
+<script src="precheck-items.js?v=b40c6749"></script>
+<script src="try-items.js?v=7702e62b"></script>
+<script src="scale-items.js?v=0297d34d"></script>
 <script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
 </body>
 </html>

@@ -83,12 +83,12 @@
         <section class="scene" data-title="재발 방지 위원회 — 기준을 다시 세우다">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">표준 연구원 도윤</span>“원인은 찾았습니다. 이제 다시는 같은 일이 없도록 <b>기준</b>을 정리해야죠. 세상의 모든 물리량은 단 <b>7개의 기본량</b>에서 나옵니다. 카드를 눌러 하나씩 확인해 보세요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="a-cards" width="900" height="256"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="sketch"><canvas id="a-cards" width="900" height="256"></canvas></div>
             <div class="info-card" id="a-cards-info">카드를 누르면 그 기본량의 단위와 정의가 여기에 나타납니다.</div>
           </div>
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">도윤</span>“기본량 가운데 <b>온도</b>는 조금 특별합니다. 우리가 쓰는 섭씨온도(℃)는 SI 기본단위가 아니에요. 기본단위는 <b>켈빈(K)</b>이고, 시작점이 다릅니다. 직접 움직여 보세요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="a-temp" width="900" height="250"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="model calc"><canvas id="a-temp" width="900" height="250"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">섭씨온도<span class="val" id="a-c-val">25 ℃</span></div>
@@ -114,6 +114,16 @@
           <div class="stage-card" style="padding:6px 0 4px"><div id="wk1"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 근화점 고도가 환산 계수 하나만 넣으면 바로 나오는 간단한 한 줄 식으로 정해집니다. <b>실제로는</b> 아홉 달 넘게 날아가는 동안 여러 번의 작은 분사에서 생긴 오차가 조금씩 쌓여 궤도가 어긋났고, 궤도는 화성의 중력과 분사 방향·시각까지 넣어 계산합니다.</li>
+      <li><b>모형에서는</b> 화성 대기의 두께와 궤도 높이를 화성 크기에 비해 크게 늘려 그렸습니다. <b>실제로는</b> 화성 반지름이 약 3,390 km라서, 226 km 높이의 길도 화성 표면에 바짝 붙어 지나가는 길입니다.</li>
+      <li><b>모형에서는</b> 80 km보다 낮으면 ‘대기에서 부서짐’으로 판정합니다. <b>실제로는</b> 궤도선과 다시 연락이 닿지 않아, 대기 속에서 부서졌는지 대기를 스치고 튕겨 나가 태양 둘레를 돌고 있는지 확인되지 않았습니다.</li>
+      <li><b>모형에서는</b> 0 K에서 입자의 떨림이 완전히 멈춥니다. <b>실제로는</b> 0 K에서도 아주 작은 떨림이 남는다고 알려져 있고, 절대 영도에 정확히 닿는 것은 불가능합니다.</li>
+      <li><b>모형에서는</b> 두 용수철저울이 똑같은 힘을 받고 눈금에 오차가 없다고 둡니다. <b>실제로는</b> 저울마다 영점과 눈금에 작은 오차가 있어서, 두 단위 사이의 환산 값은 저울로 재서 정하는 것이 아니라 정의로 정해 둔 값을 씁니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 단순하게 정한 값입니다(실제 사고에서 계산된 고도 약 57 km, 계획 고도 약 226 km만 실제 보고 값). 바탕 자료: NASA 화성 기후 궤도선 사고 조사 위원회 보고서(1999), 국제도량형국(BIPM) 국제단위계(SI) 안내서. 이 소단원의 실제 자료 카드: 국제 지구 자전·좌표계 사업(IERS) EOP 20 C04(파리 천문대) — 하루 길이가 86,400 SI 초보다 긴 시간(LOD)의 연평균과 윤초.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-01.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-01.html">개념정리 학습지</a>(<a href="sheet-01.html?key=1">정답</a>) · <a href="form-01.html">형성평가</a>(<a href="form-01.html?key=1">정답</a> · <a href="form-01.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -140,7 +150,7 @@
         <section class="scene" data-title="산책 ① — 배율 손잡이를 돌려라">
           <div class="story"><div class="who">🧑‍🏫</div><div class="say"><span class="name">동아리 선생님</span>“직접 걸어 보면 알겠지. 손잡이를 한 칸 움직일 때마다 화면 한 변이 <b>10배</b>가 된다. 가운데가 지금 보이는 것, 양옆은 한 걸음 앞뒤의 모습이야.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="b-walk" width="900" height="330"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="sketch" data-kind-pos="bl"><canvas id="b-walk" width="900" height="330"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">화면 한 변의 길이 · 10ⁿ m<span class="val" id="b-n-val">n = −2</span></div>
@@ -155,7 +165,7 @@
         <section class="scene" data-title="산책 ② — 두 크기는 몇 배 차이일까">
           <div class="story"><div class="who">🧑‍🎓</div><div class="say"><span class="name">세민</span>“걸음 수를 세면서 알았어요. <b>두 크기의 배율 차이 = 지수의 차</b>네요! 표지 두 개를 꽂아서 확인해 볼래요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="b-cmp" width="900" height="280"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="calc"><canvas id="b-cmp" width="900" height="280"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">표지 A · 10ⁿ m<span class="val" id="b-ea-val">n = 0</span></div>
@@ -175,7 +185,7 @@
         <section class="scene" data-title="산책 ③ — 빛으로 거리를 재다">
           <div class="story"><div class="who">🧑‍🏫</div><div class="say"><span class="name">동아리 선생님</span>“우주는 너무 넓어서 미터로 말하면 0이 스무 개도 넘지. 그래서 천문학자들은 <b>빛이 가는 시간</b>으로 거리를 말한단다. 1 m의 정의도 결국 빛이 간 시간이었지? 거리를 바꿔 가며 빛이 얼마나 걸리는지 보렴.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="b-light" width="900" height="260"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="calc"><canvas id="b-light" width="900" height="260"></canvas></div>
             <div class="sim-side">
               <div class="readout" id="b-light-read"></div>
               <div class="ctrl-group">
@@ -205,6 +215,15 @@
           </div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 손톱·세포·지구·은하의 크기를 10의 거듭제곱 한 값(대표 자릿수)으로만 둡니다. <b>실제로는</b> 같은 종류라도 크기에 폭이 있어서, 예를 들어 사람의 세포는 종류에 따라 지름이 몇 µm에서 100 µm이 넘기까지 합니다.</li>
+      <li><b>모형에서는</b> 화면 속 물체를 알아보기 쉬운 그림으로 그렸습니다. <b>실제로는</b> 원자나 원자핵은 이런 모양으로 볼 수 없고, 크기의 경계도 뚜렷하지 않습니다.</li>
+      <li><b>모형에서는</b> 태양까지 빛이 가는 시간을 8분 20초 하나로 둡니다. <b>실제로는</b> 지구의 공전 궤도가 타원이라 태양까지의 거리가 바뀌어, 빛이 오는 시간도 1년 동안 약 8분 10초에서 8분 27초 사이로 달라집니다. 달·행성까지의 시간도 마찬가지로 늘 바뀝니다.</li>
+      <li><b>모형에서는</b> 빛이 같은 속력으로 곧게 가는 거리만 셉니다. <b>실제로는</b> 우주가 팽창하고 있어서, 아주 먼 은하에서는 빛이 오는 데 걸린 시간과 지금 그 은하까지의 거리가 같지 않습니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 자릿수를 보려고 정한 어림값입니다. 빛의 속력 299,792,458 m/s는 국제단위계(SI)의 정의값입니다. 바탕 자료: 영화 「10의 거듭제곱(Powers of Ten)」(찰스·레이 임스, 1977), 2022 개정 교육과정 통합과학1 교과서, NASA 공개 자료. 이 소단원의 실제 자료 카드: NASA 제트추진연구소(JPL) Horizons 시스템, 보이저 1호의 지구 중심 거리(매년 1월 1일).</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-02.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-02.html">개념정리 학습지</a>(<a href="sheet-02.html?key=1">정답</a>) · <a href="form-02.html">형성평가</a>(<a href="form-02.html?key=1">정답</a> · <a href="form-02.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -235,7 +254,7 @@
               <button data-t="1">사람 몸의 세포 수</button>
               <button data-t="2">수소 원자의 지름</button>
             </div>
-            <div class="canvas-wrap studio"><canvas id="c-sci" width="900" height="262"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="calc"><canvas id="c-sci" width="900" height="262"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">소수점을 옮긴 칸 수 (왼쪽으로 옮기면 +)<span class="val" id="c-p-val">0칸</span></div>
@@ -251,7 +270,7 @@
           <div class="story"><div class="who">🧑‍🏫</div><div class="say"><span class="name">과학 선생님</span>“분자는 너무 작아서 한 개씩 셀 수가 없어. 그래서 기본량 가운데 하나인 <b>물질량(mol)</b>이 있는 거야. <b>1 mol = 6.02×10²³ 개</b>. 물은 1 mol이 18.0 g 이란다. 저울에 물을 부어 보렴.”</div></div>
           <figure class="hero-art"><img src="img/water-molecules.webp" alt="나무 실험대 위 전자저울에 물이 담긴 유리 비커가 놓여 있고, 비커는 세로로 잘린 단면이 보인다. 옆의 둥근 확대경 속에는 빨간 산소 공 하나에 흰 수소 공 둘이 굽은 모양으로 붙은 물 분자들이 빽빽하게 모여 있다." width="900" height="900" loading="lazy"><figcaption><b>분자 하나는 저울에 잡히지 않아도, 분자의 수는 저울로 셀 수 있습니다</b> 물 분자는 지름이 약 0.3 nm여서, 아무리 정밀한 저울로도 하나씩 달 수 없습니다. 그래서 과학자들은 아주 많은 입자를 정해진 개수씩 묶어 세는 기본량인 물질량(mol)을 씁니다. 저울에 오른 물의 질량에서 분자 수를 어떻게 꺼내는지 아래 모형에서 직접 확인해 보세요.</figcaption></figure>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-water" width="900" height="590"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="model calc" data-kind-pos="bl"><canvas id="c-water" width="900" height="590"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">비커에 담은 물의 질량<span class="val" id="c-m-val">50 g</span></div>
@@ -267,7 +286,7 @@
         <section class="scene" data-title="구조 ③ — 우리 반의 세포를 모두 더하면">
           <div class="story"><div class="who">🧑‍🎓</div><div class="say"><span class="name">세민</span>“이제 자신 있어요! 그런데 보고서 마지막 문장이 남았어요. <b>‘우리 반 전체의 세포 수’</b>… 한 사람이 3.7×10¹³ 개니까, 인원을 바꿔 가며 세어 볼게요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-class" width="900" height="300"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="calc"><canvas id="c-class" width="900" height="300"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">우리 반 인원<span class="val" id="c-n-val">1명</span></div>
@@ -292,6 +311,15 @@
           <div class="stage-card" style="padding:6px 0 4px"><div id="wk3"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 물의 몰 질량을 어림한 값 하나로 쓰고, 물 1 g을 1 mL로 둡니다. <b>실제로는</b> 원자량을 더 자세히 따지면 몰 질량이 조금 달라지고, 물의 밀도도 온도에 따라 조금씩 달라 25 ℃에서는 1 mL가 1 g보다 조금 가볍습니다.</li>
+      <li><b>모형에서는</b> 확대한 원 속에 물 분자를 수십 개만 그렸습니다. <b>실제로는</b> 물 분자 하나의 크기가 약 0.3 nm이고, 물 한 숟가락(약 5 g)에도 분자가 10²³개 넘게 들어 있어 그림의 개수와는 비교할 수 없습니다.</li>
+      <li><b>모형에서는</b> 반 친구 모두의 세포 수가 똑같이 3.7×10¹³개라고 두고 인원수만 곱합니다. <b>실제로는</b> 몸집과 나이에 따라 세포 수가 다르고, 3.7×10¹³도 기관별로 어림해 더한 추정값입니다.</li>
+      <li><b>모형에서는</b> 수소 원자의 지름을 0.0000000001 m(1×10⁻¹⁰ m) 하나로 둡니다. <b>실제로는</b> 원자는 가장자리가 뚜렷하지 않아서, 재는 방법에 따라 크기가 조금씩 다르게 나옵니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 사람 몸의 세포 수는 2013년 연구진의 추정값(약 3.7×10¹³개), 아보가드로수는 국제단위계(SI)의 정의값(6.02214076×10²³)을 썼습니다. 그 밖의 그림 수치는 수업용으로 단순하게 정한 값입니다. 바탕: 2022 개정 교육과정 통합과학1 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다. · 전자칠판용 <a href="board-03.html">칠판 강의 화면</a> · 빈칸 번호가 같은 <a href="sheet-03.html">개념정리 학습지</a>(<a href="sheet-03.html?key=1">정답</a>) · <a href="form-03.html">형성평가</a>(<a href="form-03.html?key=1">정답</a> · <a href="form-03.html?show=1">칠판에 띄우기</a>)</p>
     </section>
 
@@ -348,35 +376,35 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=c3418585"></script>
+<script src="../assets/theme.js?v=b0f7ed73"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>
 <script src="../assets/quiz.js?v=d1e13494"></script>
-<script src="../assets/lab.js?v=5ab4e410"></script>
+<script src="../assets/lab.js?v=8e2a04e0"></script>
 <script src="../assets/share-config.js?v=645d418e"></script>
 <script src="../assets/share.js?v=8ebc37fa"></script>
 <script src="../assets/account.js?v=435378ac"></script>
-<script src="episodes.js"></script>
-<script src="worked.js"></script>
-<script src="handoff.js"></script>
-<script src="quiz-items.js"></script>
+<script src="episodes.js?v=8cba02c9"></script>
+<script src="worked.js?v=e414e148"></script>
+<script src="handoff.js?v=a3c7d0c0"></script>
+<script src="quiz-items.js?v=b24d88a1"></script>
 <script src="../assets/review.js?v=c07fe051"></script>
 <script src="../assets/peer.js?v=b6f0b008"></script>
 <script src="../assets/qboard.js?v=b3bb8d32"></script>
-<script src="lab-cases.js"></script>
+<script src="lab-cases.js?v=5a72795f"></script>
 <script src="../assets/inquiry.js?v=405fc23c"></script>
-<script src="inquiry-items.js"></script>
+<script src="inquiry-items.js?v=158c0584"></script>
 <script src="../assets/link.js?v=48d3d217"></script>
-<script src="scale-items.js"></script>
-<script src="data/iers-lod.js"></script>
-<script src="data/voyager1.js"></script>
-<script src="real-cases.js"></script>
+<script src="scale-items.js?v=1b1f8f96"></script>
+<script src="data/iers-lod.js?v=649076b3"></script>
+<script src="data/voyager1.js?v=962265d4"></script>
+<script src="real-cases.js?v=44334d3b"></script>
 <script src="../assets/precheck.js?v=6e00687c"></script>
-<script src="precheck-items.js"></script>
-<script src="try-items.js"></script>
+<script src="precheck-items.js?v=fbcfa68f"></script>
+<script src="try-items.js?v=e3c61d44"></script>
 <script src="../assets/aicheck.js?v=59c8eb37"></script>
-<script src="aicheck-items.js"></script>
+<script src="aicheck-items.js?v=793f7485"></script>
 <script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
 </body>
 </html>
