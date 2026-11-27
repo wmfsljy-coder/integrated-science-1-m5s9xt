@@ -51,6 +51,7 @@
 
         <section class="scene" data-title="온도와 pH 다이얼 — 속도 곡선을 직접 그리다">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">생명과학 선생님</span>“효소는 <b>단백질</b>로 만들어져 있고, 단백질은 접힌 모양이 정확히 맞아야 일을 한다. 그래서 효소에는 가장 빠르게 일하는 <b>최적 온도</b>와 <b>최적 pH</b>가 있지. 김치 유산균의 효소를 실험대에 올려 두었으니, 다이얼을 직접 돌려 봐. 오른쪽에는 문제의 <b>통 ㉰</b>(끓는 국물을 부었다 식힌 통)도 같이 올려 두었다.”</div></div>
+          <div class="pv" data-key="p1-2" data-form="4"><p class="pv-q">김치 유산균 효소의 온도를 낮은 온도부터 계속 올리면, 효소의 활성(일하는 빠르기)은 어떻게 변할까요?</p><button class="pv-o" data-why="효소가 없는 보통 화학 반응은 온도가 오를수록 빨라지는 경향이 있습니다. 하지만 효소는 단백질이라 너무 뜨거우면 접힌 모양이 망가져(변성) 일을 못 합니다.">온도가 높을수록 끝없이 빨라진다</button><button class="pv-o" data-why="김치냉장고 속 김치가 천천히 익는 것은 낮은 온도에서 효소 활성이 크게 떨어지기 때문입니다. 낮은 온도에서 효소가 망가지지는 않지만 느리게 일합니다.">온도가 낮을수록 빨라진다</button><button class="pv-o" data-ok>어느 온도까지는 빨라지다가, 그보다 뜨거워지면 급히 느려진다</button><p class="pv-a">효소에는 가장 잘 일하는 <b>최적 온도</b>(와 최적 pH)가 있습니다. 그보다 너무 뜨거우면 효소 단백질의 모양이 망가지는 <b>변성</b>이 일어나, 다시 식혀도 원래대로 돌아오지 않습니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio"><canvas id="c-rate" width="900" height="440"></canvas></div>
             <div class="controls">
@@ -82,6 +83,7 @@
 
         <section class="scene" data-title="효소는 무엇을 낮추는가">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">생명과학 선생님</span>“이제 핵심이다. 화학 반응이 일어나려면 넘어야 할 <b>언덕</b>이 있어. 그 언덕의 높이를 <b>활성화 에너지</b>라고 한다. 효소는 반응물을 없애거나 새로 만들어 내는 것이 아니라, <b>언덕을 낮춰 주는</b> 일만 해. 상처에 바르는 과산화 수소수로 확인해 보자. 과산화 수소가 저절로 분해될 때 넘어야 하는 언덕은 약 <b>75 kJ/mol</b>이고, 우리 몸속 효소 <b><span data-view="mol:1DGH|사람 적혈구의 카탈레이스">카탈레이스</span></b>가 붙으면 <b>8 kJ/mol</b>까지 내려간다.”</div></div>
+          <div class="pv" data-key="p1-3" data-form="7"><p class="pv-q">효소 없이 온도만 올리는 방법과, 25 °C 그대로 효소를 넣어 활성화 에너지를 낮추는 방법 가운데 반응을 훨씬 더 빠르게 하는 쪽은 어느 쪽일까요?</p><button class="pv-o" data-ok>효소로 활성화 에너지를 낮추는 쪽</button><button class="pv-o" data-why="온도를 올리면 언덕을 넘는 분자가 늘어 빨라지는 것은 맞습니다. 하지만 올릴 수 있는 온도 범위 안에서는 언덕 자체를 낮추는 효소의 효과가 비교할 수 없이 큽니다.">온도를 올리는 쪽 — 뜨거울수록 분자가 세게 부딪친다</button><button class="pv-o" data-why="효소는 열이나 반응물을 보태 주지 않습니다. 반응이 거쳐 가는 길을 바꿔 넘어야 할 언덕(활성화 에너지)을 낮출 뿐이며, 반응 뒤에도 그대로 남습니다.">둘이 비슷하다 — 효소도 결국 반응물에 열을 보태 주는 것이다</button><p class="pv-a">효소는 <b>활성화 에너지</b>를 낮춰 반응을 빠르게 하는 생체 촉매입니다. 반응물과 생성물의 종류는 바꾸지 않고 속도만 바꿉니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio" data-kind="model calc"><canvas id="c-ea" width="900" height="400"></canvas></div>
             <div class="controls">
@@ -109,6 +111,7 @@
         <section class="scene" data-title="세탁기 속의 효소">
           <div class="story"><div class="who">👩‍🍳</div><div class="say"><span class="name">정 선생님</span>“그런데 이상해요. 김치통 옆에 둔 <b>과산화 수소수</b> 병에는 아무 일도 안 일어나던데요? 김치 속 효소가 그렇게 대단하면 그것도 분해해야 하는 거 아닌가요?”</div></div>
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">생명과학 선생님</span>“좋은 질문이에요. 효소는 <b>아무 물질에나 붙지 않습니다.</b> 효소에는 반응할 물질(<b>기질</b>)이 꼭 맞게 들어가는 홈이 있어서, 마치 <b>자물쇠와 열쇠</b>처럼 짝이 맞는 기질에만 작용하죠. 이것을 <b>기질 특이성</b>이라고 합니다. 이 성질을 사람이 가장 많이 써먹는 곳이 바로 세탁기예요. 급식실 앞치마의 얼룩으로 시험해 봅시다.”</div></div>
+          <div class="pv" data-key="p1-4" data-form="2"><p class="pv-q">핏자국(단백질) 얼룩을 녹말 분해 효소 세제로 빨면 어떻게 될까요?</p><button class="pv-o" data-why="효소는 아무 물질에나 작용하지 않습니다. 홈에 꼭 맞는 기질에만 작용하므로 녹말 분해 효소는 단백질 얼룩을 분해하지 못합니다.">효소가 들어 있으니 어떤 얼룩이든 잘 지워진다</button><button class="pv-o" data-ok>조금만 지워진다 — 효소가 없는 세제보다 나을 것이 없다</button><button class="pv-o" data-why="온도는 효소가 얼마나 빨리 일하느냐를 바꿀 뿐, 어떤 기질에 붙느냐는 바꾸지 못합니다. 짝이 맞지 않으면 어느 온도에서도 잘 지워지지 않습니다.">물 온도만 알맞게 맞추면 잘 지워진다</button><p class="pv-a">효소는 자물쇠와 열쇠처럼 짝이 맞는 기질에만 작용합니다. 이것이 <b>기질 특이성</b>이고, 핏자국에는 단백질 분해 효소가 필요합니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio"><canvas id="c-wash" width="900" height="380"></canvas></div>
             <div class="controls">
@@ -196,6 +199,7 @@
 
         <section class="scene" data-title="세포 호흡 계량기 — 포도당을 태우다">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">생명과학 선생님</span>“답을 확인하기 전에 기본부터. 우리 세포가 포도당에서 에너지를 꺼내는 과정을 <b>세포 호흡</b>이라 한다. 식으로 쓰면 <b>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O</b>이고, 이때 나온 에너지의 일부가 <b>ATP</b>에 담긴다. 크고 복잡한 물질을 작게 쪼개며 에너지를 <b>내놓는</b> 쪽 — 이것이 <b>이화 작용</b>이야. 계량기를 줄 테니 포도당의 양을 직접 바꿔 봐.”</div></div>
+          <div class="pv" data-key="p2-2" data-form="7"><p class="pv-q">세포 호흡으로 포도당을 모두 분해할 때, 포도당을 이루던 원자(질량)는 주로 어디로 나갈까요?</p><button class="pv-o" data-why="에너지가 나온다고 원자가 사라지지는 않습니다. 포도당의 탄소·수소·산소 원자는 모두 이산화 탄소와 물로 옮겨 가고, 에너지는 결합이 바뀌며 나올 뿐입니다.">에너지(열)로 바뀌어 질량이 사라진다</button><button class="pv-o" data-why="물도 생기지만, 포도당 속 탄소는 모두 이산화 탄소가 되고 생기는 이산화 탄소의 질량이 물보다 훨씬 큽니다. 그래서 빠진 살의 대부분은 날숨으로 나갑니다.">대부분 물이 되어 땀과 오줌으로 나간다</button><button class="pv-o" data-ok>대부분 이산화 탄소가 되어 날숨으로 나간다</button><p class="pv-a"><b>세포 호흡</b>(이화 작용): C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 에너지. 원자는 사라지지 않으며, 포도당의 탄소는 이산화 탄소가 되어 날숨으로 나갑니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio" data-kind="calc"><canvas id="c-resp" width="900" height="420"></canvas></div>
             <div class="controls">
@@ -217,6 +221,7 @@
         <section class="scene" data-title="단백질 공장 — 거꾸로 가는 반응">
           <div class="story"><div class="who">🧑‍🎓</div><div class="say"><span class="name">하윤</span>“그럼 몸은 부수기만 하나요? 근육이 붙거나 키가 크는 건 뭐예요?”</div></div>
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">생명과학 선생님</span>“정반대 방향도 쉬지 않고 돌아가. 작은 아미노산을 줄줄이 이어 <b>단백질</b>을 짓는 일 — 작고 간단한 물질을 크고 복잡한 물질로 <b>합성</b>하며 에너지를 <b>쓰는</b> 쪽, 이것이 <b>동화 작용</b>이다. 아미노산 두 개가 이어질 때마다 <b>물 한 분자가 빠져나오고</b>, 그 자리에 <b>펩타이드 결합</b>이 생기지. 공장을 돌려 봐.”</div></div>
+          <div class="pv" data-key="p2-3" data-form="5"><p class="pv-q">아미노산을 하나씩 이어 단백질을 만들 때(동화 작용), 에너지는 어떻게 될까요?</p><button class="pv-o" data-ok>에너지를 써야 한다 — 길게 이을수록 드는 에너지가 늘어난다</button><button class="pv-o" data-why="작은 분자를 크고 복잡한 분자로 짓는 일은 에너지를 들여야 합니다. 에너지를 내놓는 쪽은 큰 분자를 작게 쪼개는 이화 작용입니다.">에너지가 나온다 — 결합이 생길 때마다 에너지가 방출된다</button><button class="pv-o" data-why="결합마다 물 한 분자가 빠져나오는 것은 맞지만, 그 결합을 만드는 데 ATP의 에너지가 쓰입니다. 사슬이 길수록 더 많은 ATP가 듭니다.">에너지가 들지도 나오지도 않는다 — 물만 빠져나올 뿐이다</button><p class="pv-a"><b>동화 작용</b>은 작은 물질을 큰 물질로 합성하며 에너지를 흡수하고, <b>이화 작용</b>은 큰 물질을 분해하며 에너지를 방출합니다. 단백질 합성에는 ATP의 에너지가 쓰입니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio"><canvas id="c-anab" width="900" height="400"></canvas></div>
             <div class="controls">
@@ -341,6 +346,7 @@
         <section class="scene" data-title="전사와 번역 — 유전자를 읽는 기계">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">생명과학 선생님</span>“세포 안에서 정보는 늘 한 방향으로 흐른다. <b>DNA → RNA → 단백질</b>. 핵 속 <span data-view="mol:1BNA|DNA 이중 나선" data-ask="DNA의 두 가닥은 오른쪽으로 꼬일까, 왼쪽으로 꼬일까?">DNA</span>의 한쪽 가닥을 본떠 mRNA를 만드는 일이 <b>전사</b>, 그 mRNA를 세 글자씩(<b>코돈</b>) 끊어 읽어 아미노산을 이어 붙이는 일이 <b>번역</b>이야. 실제 사람의 헤모글로빈 β 유전자 앞부분을 올려 두었다. <span data-view="mol:4YBB|대장균 리보솜 — 단백질을 만드는 공장">리보솜</span>을 한 칸씩 밀어 봐.”</div></div>
           <figure class="hero-art" data-kind-pos="tr"><img src="img/protein-factory.webp" alt="사람 세포 하나를 반으로 잘라 속을 보여 주는 모형. 가운데 보라색 핵 안에 DNA 이중 나선과 인이 있고, 핵막의 구멍 하나로 가느다란 청록색 가닥이 세포질로 빠져나온다. 세포질에서는 금색 리보솜들이 그 가닥 위에 붙어 주황색 구슬 사슬을 만들고, 둘레에 미토콘드리아와 소포체가 보인다." width="900" height="900" loading="lazy"><figcaption><b>설계도 원본은 핵 밖으로 한 번도 나가지 않습니다</b> 세포핵 속 DNA는 단백질을 만드는 설계도이지만, 단백질을 조립하는 리보솜은 핵 밖 세포질에 있습니다. 그래서 세포는 DNA를 본뜬 복사본을 만들어 핵막의 작은 구멍으로 내보냅니다. 리보솜이 이 복사본을 읽어 아미노산을 하나씩 이어 붙이는 과정을 아래 모형에서 직접 따라가 보세요. <span class="art-note">⚠ 세포 속 구조의 크기는 실제 비율이 아닙니다.</span></figcaption></figure>
+          <div class="pv" data-key="p3-2" data-form="2"><p class="pv-q">리보솜이 mRNA를 따라 한 칸(코돈 하나)씩 나아갈 때마다 사슬에 붙는 아미노산은 몇 개일까요?</p><button class="pv-o" data-why="염기는 4종류뿐이라 한 글자로는 20가지 아미노산을 다 나타낼 수 없습니다. 그래서 세 글자(코돈)가 모여야 아미노산 하나를 정합니다.">염기 1개마다 1개씩, 한 칸에 3개</button><button class="pv-o" data-ok>코돈 하나마다 1개</button><button class="pv-o" data-why="리보솜은 mRNA를 세 글자씩 차례로 읽으며 그때마다 아미노산을 하나씩 바로 이어 붙입니다.">코돈 몇 개를 모아 읽은 뒤에 한꺼번에 여러 개</button><p class="pv-a"><b>전사</b>로 DNA의 정보를 mRNA에 옮기고, <b>번역</b>에서 리보솜이 mRNA를 세 염기(<b>코돈</b>)씩 읽어 아미노산을 하나씩 잇습니다. 정보는 DNA → RNA → 단백질로 흐릅니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap" style="background:#e4eaf1" data-kind-pos="br"><canvas id="c-express" width="900" height="884"></canvas></div>
             <div class="controls">
@@ -361,6 +367,7 @@
 
         <section class="scene" data-title="한 글자 바꾸기">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">생명과학 선생님</span>“이제 잉그램이 찾아낸 것을 우리 손으로 재현해 보자. 자리를 고르고 염기 버튼을 누르면, DNA 주형 가닥의 그 자리 <b>한 글자만</b> 바뀐다. 자리 슬라이더를 다시 움직이면 서열은 원래대로 돌아오니 마음껏 시험해도 돼. 바뀐 글자가 mRNA와 아미노산을 어떻게 흔드는지 봐라.”</div></div>
+          <div class="pv" data-key="p3-3" data-form="5"><p class="pv-q">DNA 주형 가닥의 염기 한 글자를 다른 염기로 바꾸면, 만들어지는 단백질의 아미노산 서열은 어떻게 될까요?</p><button class="pv-o" data-why="여러 코돈이 같은 아미노산을 지정하는 경우가 많아, 글자가 바뀌어도 같은 아미노산이 들어가면 단백질은 그대로입니다.">한 글자라도 바뀌면 반드시 아미노산이 바뀐다</button><button class="pv-o" data-why="글자 하나를 다른 글자로 바꾸는 경우에는 그 코돈 하나만 영향을 받고 나머지 코돈은 그대로 읽힙니다. 다만 그 자리가 정지 코돈이 되면 사슬이 그곳에서 끊깁니다.">한 글자만 바뀌어도 그 뒤 서열 전체가 뒤죽박죽이 된다</button><button class="pv-o" data-ok>바뀐 글자에 따라 아미노산 하나가 바뀌기도, 그대로이기도, 사슬이 도중에 끊기기도 한다</button><p class="pv-a">염기 하나가 바뀌는 <b>돌연변이</b>는 그 코돈의 아미노산 하나만 바꿀 수도(낫 모양 적혈구), 같은 아미노산이라 아무 일 없을 수도, <b>정지 코돈</b>을 만들어 사슬을 끊을 수도 있습니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio"><canvas id="c-mut" width="900" height="460"></canvas></div>
             <div class="controls">
@@ -388,6 +395,7 @@
         <section class="scene" data-title="30억 분의 1,600">
           <div class="story"><div class="who">🧑‍🎓</div><div class="say"><span class="name">하윤</span>“잠깐만요. 그럼 전사를 할 때 우리 <b>DNA 전체</b>가 통째로 RNA로 바뀌는 건가요? 그렇게 긴 RNA가 핵 밖으로 어떻게 나가요?”</div></div>
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">생명과학 선생님</span>“많이들 그렇게 생각하지. 얼마나 다른지 <b>자로 재 보자.</b> 배율 다이얼을 돌려 사람의 DNA 전체에서 헤모글로빈 β 유전자를 찾아봐. 화면 가로 한 줄이 몇 염기쌍인지 옆에 적어 두었다.”</div></div>
+          <div class="pv" data-key="p3-4" data-form="3"><p class="pv-q">사람의 DNA 전체에 견주면, 헤모글로빈 β 유전자는 얼마나 긴 부분일까요?</p><button class="pv-o" data-ok>아주 작은 일부라 크게 확대해야 겨우 보인다</button><button class="pv-o" data-why="단백질이 중요하다고 유전자가 긴 것은 아닙니다. 헤모글로빈 β 유전자는 약 1,600 염기쌍으로, 사람 DNA 약 30억 염기쌍에 견주면 아주 짧습니다.">DNA의 상당 부분을 차지한다 — 중요한 단백질이니 유전자도 길다</button><button class="pv-o" data-why="사람의 DNA에는 유전자가 몇 개가 아니라 약 2만 개나 들어 있고, 유전자 사이에는 유전자가 아닌 긴 부분도 있습니다. 그래서 유전자 하나는 DNA 전체에 견주면 아주 짧은 조각입니다.">DNA 전체의 몇 분의 1쯤이라 조금만 확대해도 잘 보인다 — 사람의 유전자는 몇 개뿐이다</button><p class="pv-a">헤모글로빈 β 유전자는 사람 DNA 전체의 아주 작은 일부입니다. DNA에는 수많은 <b>유전자</b>가 들어 있고, <b>전사</b>는 그 가운데 필요한 유전자 부분만 골라 RNA로 옮기므로 RNA는 DNA보다 훨씬 짧으며, 전사가 끝나도 DNA는 그대로 남습니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio" data-kind="text" data-kind-pos="br"><canvas id="c-scale" width="900" height="430"></canvas></div>
             <div class="controls">
@@ -487,7 +495,7 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=b0f7ed73"></script>
+<script src="../assets/theme.js?v=f0b96aff"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>
